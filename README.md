@@ -16,6 +16,17 @@ flowchart TD
   P --> F4["Research Documentation"]
   F0 --> V1["Visible-Light Photography"]
   F0 --> V2["Infrared Photography"]
+  classDef default fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
+  classDef agent fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef project fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef capability fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef department fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef tool fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef process fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef result fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef system fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  linkStyle default stroke:#FF6A00,stroke-width:2px;
 ```
 
 The branches show creative families. The two leaves illustrate variants of the first family, not the complete catalog.
@@ -30,6 +41,17 @@ flowchart LR
   C --> E[Prompt composition]
   D --> E
   E --> F[Text-to-image or image-to-image plan]
+  classDef default fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
+  classDef agent fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef project fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef capability fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef department fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef tool fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef process fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef result fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef system fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  linkStyle default stroke:#FF6A00,stroke-width:2px;
 ```
 
 - **Text-to-image:** describe the creative intent and choose a family, variant, view and style.
@@ -40,3 +62,7 @@ flowchart LR
 ## Status
 
 This is a documentation-only preview. The taxonomy is subject to revision during validation. No downloadable checkpoints, model weights, generation service or released application are included. A public release may follow after qualification.
+
+## Graph color convention
+
+Project accent: `#FF6A00`. Graph nodes use a neutral dark surface, with the project accent on outlines, labels and arrows. Arrow labels and direction carry the relationship meaning. White is reserved for exceptional critical highlights; it is not a project color.
